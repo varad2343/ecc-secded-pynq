@@ -1,0 +1,13 @@
+name: simulation
+on: [push, pull_request]
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y iverilog
+      - run: |
+          set -o pipefail
+          sh run_sims.sh | tee sim.log
+          ! grep -w FAIL sim.log
+          test "$(grep -c PASS sim.log)" -ge 5
