@@ -1,5 +1,7 @@
 # SEC-DED ECC Memory with Fault Injection on PYNQ-Z2
 
+![ecc-secded-pynq technical overview](docs/figure.jpg)
+
 A memory that corrects single-bit errors and detects double-bit errors, with real-time fault injection, written in Verilog for the PYNQ-Z2 (xc7z020).
 
 Digital IC Design course project, 2026-27, E&TC, Vishwakarma Institute of Technology, Pune.
